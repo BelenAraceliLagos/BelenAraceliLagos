@@ -17,9 +17,9 @@ Mi trayectoria previa me dio superpoderes en **resolución de problemas**, **com
 * **Herramientas:** Git, GitHub.
 
 ### 🚀 En qué estoy trabajando:
-* 📱 **Proyectos Destacados:
-  ** Trabajé en el desarrollo de un sistema de automatización de procesos de negocio en una empresa de ciberseguridad, además de un asistente de auditorias y gestión documental.
-  ** Desarrollando una aplicación móvil en **Flutter** para facilitar la gestión de citas médicas y tareas administrativas para personas mayores.
+* 📱 **Proyectos Destacados:**
+  * Trabajé en el desarrollo de un sistema de automatización de procesos de negocio en una empresa de ciberseguridad, además de un asistente de auditorias y gestión documental.
+  * Desarrollando una aplicación móvil en **Flutter** para facilitar la gestión de citas médicas y tareas administrativas para personas mayores.
 * 💻 Fortaleciendo mis conocimientos en arquitectura de microservicios con **Spring Boot** y Seguridad Cloud.
 * 🔍 Buscando proyectos desafiantes para aportar mis conocimientos y seguir creciendo profesionalmente.
 
